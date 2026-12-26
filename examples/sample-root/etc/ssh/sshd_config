@@ -1,0 +1,15 @@
+# Sample fixture: intentionally misconfigured. Not a real server config.
+Port 22
+PermitRootLogin yes
+PasswordAuthentication yes
+PermitEmptyPasswords yes
+MaxAuthTries 10
+X11Forwarding yes
+AllowTcpForwarding yes
+UsePAM no
+LoginGraceTime 5m
+# Duplicate: sshd keeps the first value (yes), this line is ignored.
+PermitRootLogin no
+
+Match User backup
+    PasswordAuthentication no
